@@ -17,6 +17,18 @@ For this year, i have choosen Go as my main language for the puzzles, all of sol
 ### [Day 5] Binary Boarding
 
 
+# Advent of Code 2026
+
+## Odin solutions
+
+The 2026 puzzles are solved in [Odin](https://odin-lang.org/), under [`2026/`](2026/). Puzzle inputs and build outputs are not committed.
+
+From the `2026/` directory, run a solution with:
+
+```sh
+odin run day1.odin -file
+```
+
 # About Advent of Code
 
 Advent of Code is an Advent calendar of small programming puzzles for a variety of skill sets and skill levels that can be solved in any programming language you like. People use them as a speed contest, interview prep, company training, university coursework, practice problems, or to challenge each other.

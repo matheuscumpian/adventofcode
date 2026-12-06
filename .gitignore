@@ -13,3 +13,7 @@
 
 # Dependency directories (remove the comment below to include it)
 # vendor/
+
+# Advent of Code 2026 (Odin)
+2026/day_*.txt
+2026/debug_build*
