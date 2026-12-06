@@ -1,14 +1,14 @@
-# Advent of Code 2020
+# Advent of Code
 
-## My solutions for this year
+My solutions, grouped by year.
+
+## 2020 — Go
 
 For this year, i have choosen Go as my main language for the puzzles, all of solutions are 100% mine, without any external code.
 
-
 ![Gopher](https://github.com/gopher-lang/gopher/blob/master/doc/gopher/fiveyears.jpg?raw=true)
 
-
-## Puzzles
+Puzzles live in [`2020/`](2020/).
 
 ### [Day 1] Report Repair
 ### [Day 2] Password Philosophy
@@ -16,10 +16,7 @@ For this year, i have choosen Go as my main language for the puzzles, all of sol
 ### [Day 4] Passport Processing
 ### [Day 5] Binary Boarding
 
-
-# Advent of Code 2026
-
-## Odin solutions
+## 2026 — Odin
 
 The 2026 puzzles are solved in [Odin](https://odin-lang.org/), under [`2026/`](2026/). Puzzle inputs and build outputs are not committed.
 
