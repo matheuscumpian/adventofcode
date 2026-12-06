@@ -14,6 +14,5 @@
 # Dependency directories (remove the comment below to include it)
 # vendor/
 
-# Advent of Code 2026 (Odin)
-2026/day_*.txt
+# Advent of Code 2026 (Odin) build outputs
 2026/debug_build*
